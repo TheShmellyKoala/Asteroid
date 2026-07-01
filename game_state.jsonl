@@ -1,4 +1,1 @@
-{"timestamp": "14:55:56.768", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "14:55:57.742", "elapsed_s": 1, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "14:55:58.720", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720]}
-{"timestamp": "14:55:59.686", "elapsed_s": 3, "frame": 240, "screen_size": [1280, 720]}
+{"timestamp": "17:41:32.079", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
